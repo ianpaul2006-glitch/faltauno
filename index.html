@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FaltaUno — FerCarros</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            naranja: '#E65C00',
+            verde: '#7FBF00',
+            negro: '#1A1A1A',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body { background: #1A1A1A; color: #FFFFFF; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    input, textarea, select {
+      background: #2D2D2D;
+      border: 1px solid #3D3D3D;
+      color: #FFFFFF;
+      outline: none;
+    }
+    input:focus, textarea:focus, select:focus { border-color: #E65C00; }
+    input::placeholder, textarea::placeholder { color: #6B7280; }
+    select option { background: #2D2D2D; }
+    .fade-in { animation: fadeIn 0.2s ease-in; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: #1A1A1A; }
+    ::-webkit-scrollbar-thumb { background: #E65C00; border-radius: 2px; }
+    .badge-pendiente  { background: #4B5563; }
+    .badge-en_proceso { background: #2563EB; }
+    .badge-comprado   { background: #7FBF00; color: #1A1A1A !important; }
+    .badge-cerrado    { background: #374151; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="supabase-client.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
